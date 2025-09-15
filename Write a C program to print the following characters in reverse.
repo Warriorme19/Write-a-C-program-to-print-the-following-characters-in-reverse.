@@ -1,0 +1,19 @@
+//Write a C program to print the following characters in reverse.
+#include <stdio.h>
+
+int main()
+{
+    char a,b,c; 
+    
+     printf("Enter the first character: ");
+     scanf(" %c",&a);
+     
+     printf("Enter the second character: ");
+     scanf(" %c",&b);
+     
+     printf("Enter the third character:  ");
+     scanf(" %c",&c);
+     
+     printf("%c%c%c",c,b,a);
+    return 0;
+}
